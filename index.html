@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#fbe4ec" />
+  <title>My Lovely Pet</title>
+  <style>
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #fbe4ec;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      user-select: none; -webkit-user-select: none; touch-action: none; }
+    #scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+    .topbar { position: fixed; top: 0; left: 0; right: 0; display: flex; justify-content: space-between;
+      align-items: center; padding: calc(env(safe-area-inset-top) + 12px) 14px 0; pointer-events: none; }
+    .chip { background: rgba(255,255,255,.85); border-radius: 999px; padding: 8px 14px;
+      font-weight: 700; font-size: 15px; color: #6b4a5a; box-shadow: 0 4px 14px rgba(120,70,90,.18); }
+    .bottombar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-around;
+      gap: 6px; padding: 10px 10px calc(env(safe-area-inset-bottom) + 12px); }
+    .btn { flex: 1; border: 0; border-radius: 18px; padding: 12px 2px; font-size: 12px; font-weight: 700;
+      color: #6b4a5a; background: rgba(255,255,255,.92); box-shadow: 0 6px 16px rgba(120,70,90,.2);
+      display: flex; flex-direction: column; align-items: center; gap: 4px; }
+    .btn span { font-size: 22px; line-height: 1; }
+    .btn:active { transform: scale(.94); }
+  </style>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div class="topbar">
+    <div class="chip">🪙 <span id="gold">0</span></div>
+    <div class="chip" id="petname">Pamuk</div>
+    <div class="chip">😊 <span id="mood">80</span>%</div>
+  </div>
+  <div class="bottombar">
+    <button class="btn"><span>🍖</span>Besle</button>
+    <button class="btn"><span>💗</span>Sev</button>
+    <button class="btn"><span>🎾</span>Oyna</button>
+    <button class="btn"><span>🛍️</span>Mağaza</button>
+    <button class="btn"><span>👕</span>Gardırop</button>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
